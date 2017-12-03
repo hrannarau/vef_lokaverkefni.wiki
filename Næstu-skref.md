@@ -1,0 +1,1 @@
+Við hefðum getað bætt til dæmis með því að nota cookies og/eða sessions meira og einnig mysql. Einnig vorum við pínu að flýta okkur með seinustu skrefin af því sem við gerðum og gerðum þau ekki endilega fullkomnlega, betra skipulag hefði hjálpað okkur rosalega mikið.
