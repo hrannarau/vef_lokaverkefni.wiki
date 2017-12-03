@@ -13,4 +13,4 @@ Við unnum saman að gera /checkout og /confirm vegna þess að við vorum með 
 Við vorum eftir í skólanum og unnum allir saman í /checkout vegna þess að okkur fannst það rosalega erfitt og það tók án efa lengsta tímann að gera.
 Við notuðum bara eina skrá fyrir kóðann sjálfan þannig Nathan og Þröstur sentu Hrannari kóðann sem þeir gerðu og hann setti það í skrána og commitaði.
 
-Nathan var með vesen með accountið sitt og notaði accountið mitt til þess að gera hlutann sinn og óvart commitaði í gegnum github accountið mitt.
+Nathan var með vesen með accountið sitt og notaði accountið mitt til þess að gera hlutann sinn.
